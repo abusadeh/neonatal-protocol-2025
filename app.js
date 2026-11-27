@@ -48,10 +48,10 @@ window.addEventListener('DOMContentLoaded', () => {
 
 async function initApp() {
   try {
-    const res = await fetch('drugs_index.json?v=5.0.0');
+    const res = await fetch('drugs_index.json?v=7.0.0');
     drugsData = await res.json();
 
-    const textRes = await fetch('pages_text.json?v=5.0.0');
+    const textRes = await fetch('pages_text.json?v=7.0.0');
     pagesTextData = await textRes.json();
 
     renderDrugList(drugsData);
