@@ -1,4 +1,4 @@
-const CACHE_NAME = 'neofax-2024-v2.5.1';
+﻿const CACHE_NAME = 'neonatal-protocol-2025-v2.5.1';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -82,3 +82,4 @@ self.addEventListener('fetch', (event) => {
     );
   }
 });
+
