@@ -1,10 +1,10 @@
-﻿const CACHE_NAME = 'neonatal-protocol-2025-v3.5.1';
+﻿const CACHE_NAME = 'neonatal-protocol-2025-v4.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './style.css?v=2.5.1',
-  './app.js?v=2.5.1',
-  './calculator_drugs.js?v=2.5.1',
+  './style.css?v=4.0.0',
+  './app.js?v=4.0.0',
+  './calculator_drugs.js?v=4.0.0',
   './manifest.json',
   './drugs_index.json',
   './pages_text.json',

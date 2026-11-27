@@ -115,10 +115,10 @@ function showToast(msg) {
 // 1. Initialize App Data
 async function initApp() {
   try {
-    const drugsRes = await fetch('drugs_index.json');
+    const drugsRes = await fetch('drugs_index.json?v=4.0.0');
     drugsData = await drugsRes.json();
 
-    const textRes = await fetch('pages_text.json');
+    const textRes = await fetch('pages_text.json?v=4.0.0');
     pagesTextData = await textRes.json();
 
     renderDrugList(drugsData);
@@ -229,7 +229,7 @@ function highlightMatch(text, query) {
 // 4. Page Viewer
 function goToPage(index) {
   currentPageIndex = Math.max(0, Math.min(index, TOTAL_PAGES - 1));
-  const bookPage = 840 + currentPageIndex;
+  const bookPage = (drugsData.find(d => d.page_index === currentPageIndex)?.book_page) || (currentPageIndex + 1);
 
   // Title
   if (currentDrug && currentDrug.page_index === currentPageIndex) {
@@ -293,25 +293,25 @@ calcDrugBtn.addEventListener('click', () => {
 
 // 5. Jump to Page Modal
 searchJumpBtn.addEventListener('click', () => {
-  jumpPageInput.value = 840 + currentPageIndex;
+  jumpPageInput.value = currentPageIndex + 1;
   jumpModal.classList.add('show');
   jumpPageInput.focus();
 });
 
 pageJumpPill.addEventListener('click', () => {
-  jumpPageInput.value = 840 + currentPageIndex;
+  jumpPageInput.value = currentPageIndex + 1;
   jumpModal.classList.add('show');
   jumpPageInput.focus();
 });
 
 btnConfirmJump.addEventListener('click', () => {
   const val = parseInt(jumpPageInput.value, 10);
-  if (val >= 840 && val <= 1283) {
+  if (val >= 1 && val <= TOTAL_PAGES) {
     jumpModal.classList.remove('show');
-    goToPage(val - 840);
+    goToPage(val - 1);
     showScreen('page');
   } else {
-    alert('Please enter a valid page number between 840 and 1283.');
+    alert(`Please enter a valid page number between 1 and ${TOTAL_PAGES}.`);
   }
 });
 
@@ -329,7 +329,7 @@ copyTextBtn.addEventListener('click', () => {
 
 function openTextModal(text) {
   const title = viewerDrugTitle.textContent;
-  textModalTitle.textContent = `${title} - P. ${840 + currentPageIndex}`;
+  textModalTitle.textContent = `${title} - P. ${currentPageIndex + 1}`;
   textModalBody.textContent = text || 'No extracted text available for this page.';
   textModal.classList.add('show');
 }
@@ -351,7 +351,7 @@ exportPageBtn.addEventListener('click', () => {
 
 exportImageBtn.addEventListener('click', async () => {
   exportModal.classList.remove('show');
-  const bookPage = 840 + currentPageIndex;
+  const bookPage = (drugsData.find(d => d.page_index === currentPageIndex)?.book_page) || (currentPageIndex + 1);
   const title = viewerDrugTitle.textContent.replace(/[^A-Za-z0-9]/g, '_');
   const filename = `HarrietLane_P${bookPage}_${title}.webp`;
 
@@ -374,7 +374,7 @@ exportImageBtn.addEventListener('click', async () => {
 
 exportTextBtn.addEventListener('click', async () => {
   exportModal.classList.remove('show');
-  const bookPage = 840 + currentPageIndex;
+  const bookPage = (drugsData.find(d => d.page_index === currentPageIndex)?.book_page) || (currentPageIndex + 1);
   const title = viewerDrugTitle.textContent;
   const text = pagesTextData[String(currentPageIndex)] || '';
 
@@ -458,8 +458,8 @@ function initCalculator() {
 
   // Jump to Book
   btnViewInBook.addEventListener('click', () => {
-    const page = parseInt(btnViewInBook.dataset.page || '840', 10);
-    const pIdx = Math.max(0, Math.min(page - 840, TOTAL_PAGES - 1));
+    const page = parseInt(btnViewInBook.dataset.page || '1', 10);
+    const pIdx = Math.max(0, Math.min(page - 1, TOTAL_PAGES - 1));
     switchTab('book');
     goToPage(pIdx);
     showScreen('page');
@@ -490,7 +490,7 @@ function setCalcMode(mode) {
     resultDrugTitle.textContent = 'Custom Pediatric Regimen';
     calcNotesText.textContent = 'Custom mode allows entering any target dose per kg and commercial liquid strength.';
     btnViewBookText.textContent = '📖 Browse Neonatal Protocol Formulary';
-    btnViewInBook.dataset.page = '840';
+    btnViewInBook.dataset.page = '1';
     calculateDose();
   }
 }
