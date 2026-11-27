@@ -1,1 +1,0 @@
-﻿const CALCULATOR_DRUGS = [];

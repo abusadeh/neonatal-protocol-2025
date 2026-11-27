@@ -1,13 +1,12 @@
-﻿const CACHE_NAME = 'neonatal-protocol-2025-v4.0.0';
+﻿const CACHE_NAME = 'neonatal-protocol-2025-v5.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './style.css?v=4.0.0',
-  './app.js?v=4.0.0',
-  './calculator_drugs.js?v=4.0.0',
+  './style.css?v=5.0.0',
+  './app.js?v=5.0.0',
   './manifest.json',
-  './drugs_index.json',
-  './pages_text.json',
+  './drugs_index.json?v=5.0.0',
+  './pages_text.json?v=5.0.0',
   './icon-192.png',
   './icon-512.png'
 ];
@@ -16,7 +15,7 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      console.log('[SW] Pre-caching core assets v2.5.1...');
+      console.log('[SW] Pre-caching core assets v5.0.0...');
       return cache.addAll(CORE_ASSETS).catch((err) => {
         console.warn('[SW] Core asset pre-caching partial failure:', err);
       });
@@ -47,7 +46,7 @@ self.addEventListener('fetch', (event) => {
                          url.pathname.endsWith('.ico');
 
   if (isImageOrMedia) {
-    // Cache-first for images, falling back to network
+    // Cache-first for images, fallback to network
     event.respondWith(
       caches.match(event.request).then((cached) => {
         if (cached) return cached;
@@ -61,7 +60,7 @@ self.addEventListener('fetch', (event) => {
       })
     );
   } else {
-    // Network-first for code assets (HTML, JS, CSS, JSON) to ensure updates are NEVER delayed
+    // Network-first for code assets (HTML, JS, CSS, JSON)
     event.respondWith(
       fetch(event.request)
         .then((response) => {
@@ -82,5 +81,3 @@ self.addEventListener('fetch', (event) => {
     );
   }
 });
-
-
