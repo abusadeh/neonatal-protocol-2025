@@ -1,1127 +1,2986 @@
 [
   {
-    "name": "Acronyms and Abbreviations",
-    "brand_names": "General",
-    "see": "Section: General",
-    "page_index": 7,
-    "page_number": 8,
-    "book_page": 7,
-    "match_type": "EXACT_MATCH"
+    "name": "Title & Cover",
+    "brand_names": "Front Matter",
+    "see": "Front Matter",
+    "page_index": 0,
+    "page_number": 1,
+    "book_page": 1
   },
   {
-    "name": "Acknowledgments",
-    "brand_names": "General",
-    "see": "Section: General",
-    "page_index": 12,
-    "page_number": 13,
-    "book_page": 12,
-    "match_type": "EXACT_MATCH"
+    "name": "Foreword by Minister of Health",
+    "brand_names": "Front Matter",
+    "see": "Front Matter",
+    "page_index": 1,
+    "page_number": 2,
+    "book_page": 1
+  },
+  {
+    "name": "Acronyms and Abbreviations",
+    "brand_names": "Front Matter",
+    "see": "Front Matter",
+    "page_index": 7,
+    "page_number": 8,
+    "book_page": 7
   },
   {
     "name": "Introduction",
-    "brand_names": "General",
-    "see": "Section: General",
-    "page_index": 14,
-    "page_number": 15,
-    "book_page": 14,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "Front Matter",
+    "see": "Front Matter",
+    "page_index": 13,
+    "page_number": 14,
+    "book_page": 14
   },
   {
-    "name": "Labor Ward and Resuscitation Guidelines",
+    "name": "Office for the Middle East & North Africa",
     "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
-    "see": "Section: SECTION A: Labor Ward and Resuscitation Guidelines",
+    "see": "SECTION A: Labor Ward and Resuscitation Guidelines",
+    "page_index": 13,
+    "page_number": 14,
+    "book_page": 13
+  },
+  {
+    "name": "Introduction",
+    "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
+    "see": "SECTION A: Labor Ward and Resuscitation Guidelines",
     "page_index": 14,
     "page_number": 15,
-    "book_page": 14,
-    "match_type": "EXACT_MATCH"
+    "book_page": 14
+  },
+  {
+    "name": "Labor Ward and Resuscitation",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 15,
+    "page_number": 16,
+    "book_page": 15
   },
   {
     "name": "Labor Ward Calls",
-    "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
-    "see": "Section: SECTION A: Labor Ward and Resuscitation Guidelines",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
     "page_index": 16,
     "page_number": 17,
-    "book_page": 16,
-    "match_type": "EXACT_MATCH"
+    "book_page": 16
   },
   {
     "name": "Antenatal Neonatal Counselling",
-    "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
-    "see": "Section: SECTION A: Labor Ward and Resuscitation Guidelines",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
     "page_index": 17,
     "page_number": 18,
-    "book_page": 17,
-    "match_type": "EXACT_MATCH"
+    "book_page": 17
   },
   {
     "name": "Neonatal Resuscitation",
-    "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
-    "see": "Section: SECTION A: Labor Ward and Resuscitation Guidelines",
-    "page_index": 16,
-    "page_number": 17,
-    "book_page": 16,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 18,
+    "page_number": 19,
+    "book_page": 18
   },
   {
-    "name": "Early Essential newborn care practices",
-    "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
-    "see": "Section: SECTION A: Labor Ward and Resuscitation Guidelines",
+    "name": "Meconium aspirator",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 19,
+    "page_number": 20,
+    "book_page": 19
+  },
+  {
+    "name": "Please see below the Algorithm of NRP (2020)",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 20,
+    "page_number": 21,
+    "book_page": 20
+  },
+  {
+    "name": "Early Essential Newborn Care:",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
     "page_index": 21,
     "page_number": 22,
-    "book_page": 21,
-    "match_type": "EXACT_MATCH"
+    "book_page": 21
   },
   {
-    "name": "Kangaroo mother care (KMC) pracitces",
-    "brand_names": "SECTION A: Labor Ward and Resuscitation Guidelines",
-    "see": "Section: SECTION A: Labor Ward and Resuscitation Guidelines",
+    "name": "START IM OR IV ANTIBIOTICS",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 22,
+    "page_number": 23,
+    "book_page": 22
+  },
+  {
+    "name": "Basin with 0.5% chlorine solution for decontamination",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 23,
+    "page_number": 24,
+    "book_page": 23
+  },
+  {
+    "name": "and stimulation",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 24,
+    "page_number": 25,
+    "book_page": 24
+  },
+  {
+    "name": "Apply the second clamp at 5 cm from the umbilical base (or 3 cm from the",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 25,
+    "page_number": 26,
+    "book_page": 25
+  },
+  {
+    "name": "III.",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 26,
+    "page_number": 27,
+    "book_page": 26
+  },
+  {
+    "name": "Look for malformations:",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 27,
+    "page_number": 28,
+    "book_page": 27
+  },
+  {
+    "name": "injections far outweigh the risks.",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 28,
+    "page_number": 29,
+    "book_page": 28
+  },
+  {
+    "name": "baby or twin",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 29,
+    "page_number": 30,
+    "book_page": 29
+  },
+  {
+    "name": "If a thermometer is not available, assess warmth every four hours by touching",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 30,
+    "page_number": 31,
+    "book_page": 30
+  },
+  {
+    "name": "Look at the eyes",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 31,
+    "page_number": 32,
+    "book_page": 31
+  },
+  {
+    "name": "any jaundice in first 24 hours of life, or yellow palms and soles at any",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 32,
+    "page_number": 33,
+    "book_page": 32
+  },
+  {
+    "name": "Kangaroo Mother Care (KMC)",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
     "page_index": 33,
     "page_number": 34,
-    "book_page": 33,
-    "match_type": "FALLBACK_OFFSET"
+    "book_page": 33
   },
   {
-    "name": "Normal Nursery and Well Newborn Protocols",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
-    "page_index": 35,
-    "page_number": 36,
-    "book_page": 35,
-    "match_type": "EXACT_MATCH"
+    "name": "notes that it can be done as much as 24 hours a day, encouraging a",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 34,
+    "page_number": 35,
+    "book_page": 34
   },
   {
-    "name": "Physical Examination of the Newborn",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "Normal Nursery and Well Newborn",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 35,
     "page_number": 36,
-    "book_page": 35,
-    "match_type": "EXACT_MATCH"
+    "book_page": 35
+  },
+  {
+    "name": "Hemangioma on nose or",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 36,
+    "page_number": 37,
+    "book_page": 36
+  },
+  {
+    "name": "Chest",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 37,
+    "page_number": 38,
+    "book_page": 37
+  },
+  {
+    "name": "developmental hip dysplasia",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 38,
+    "page_number": 39,
+    "book_page": 38
   },
   {
     "name": "Identifying Newborn with Danger Signs",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 39,
     "page_number": 40,
-    "book_page": 39,
-    "match_type": "EXACT_MATCH"
+    "book_page": 39
+  },
+  {
+    "name": "Any baby with one or more of these signs should be evaluated for one or more of the",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 40,
+    "page_number": 41,
+    "book_page": 40
   },
   {
     "name": "Well Baby Nursery Comprehensive Care",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 41,
     "page_number": 42,
-    "book_page": 41,
-    "match_type": "EXACT_MATCH"
+    "book_page": 41
   },
   {
-    "name": "Breastfeeding Procedure and Maternal Support",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "An unperfumed, mild soap should be used and kept on a soap dish or paper towel, not",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 42,
+    "page_number": 43,
+    "book_page": 42
+  },
+  {
+    "name": "Preterm infants (BW < 2 kg)",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 43,
+    "page_number": 44,
+    "book_page": 43
+  },
+  {
+    "name": "Baby friendly hospital initiative and Breastfeeding",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 44,
     "page_number": 45,
-    "book_page": 44,
-    "match_type": "EXACT_MATCH"
+    "book_page": 44
+  },
+  {
+    "name": "Breast milk continues to provide high-quality nutrients and helps protect against",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 45,
+    "page_number": 46,
+    "book_page": 45
+  },
+  {
+    "name": "Baby's bottom supported",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 46,
+    "page_number": 47,
+    "book_page": 46
+  },
+  {
+    "name": "The number of wet diapers increases daily by a minimum of one additional diaper",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 47,
+    "page_number": 48,
+    "book_page": 47
   },
   {
     "name": "Infection Control and Prevention",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 48,
     "page_number": 49,
-    "book_page": 48,
-    "match_type": "EXACT_MATCH"
+    "book_page": 48
+  },
+  {
+    "name": "Management of central lines is done according to the Neonatal Guideline “Central",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 49,
+    "page_number": 50,
+    "book_page": 49
+  },
+  {
+    "name": "Infection spread from staff and visitors:",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 50,
+    "page_number": 51,
+    "book_page": 50
   },
   {
     "name": "No Urine Output in 24-48 Hours",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 51,
     "page_number": 52,
-    "book_page": 51,
-    "match_type": "EXACT_MATCH"
+    "book_page": 51
   },
   {
     "name": "No Stool in 48 Hours",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 52,
     "page_number": 53,
-    "book_page": 52,
-    "match_type": "EXACT_MATCH"
+    "book_page": 52
   },
   {
-    "name": "Newborn Blood Spot Testing (Screening)",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "Newborn Blood Spot Testing for Congenital",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 53,
     "page_number": 54,
-    "book_page": 53,
-    "match_type": "EXACT_MATCH"
+    "book_page": 53
   },
   {
     "name": "Newborn Hearing Screening",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 54,
     "page_number": 55,
-    "book_page": 54,
-    "match_type": "EXACT_MATCH"
+    "book_page": 54
+  },
+  {
+    "name": "loss (e.g., auditory neuropathy/dyssynchrony).",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 55,
+    "page_number": 56,
+    "book_page": 55
   },
   {
     "name": "Sacral Dimples",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 56,
     "page_number": 57,
-    "book_page": 56,
-    "match_type": "EXACT_MATCH"
+    "book_page": 56
   },
   {
     "name": "Developmental Dysplasia of the Hip (DDH)",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 57,
     "page_number": 58,
-    "book_page": 57,
-    "match_type": "EXACT_MATCH"
+    "book_page": 57
   },
   {
-    "name": "Early Onset Sepsis",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "Process",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 58,
+    "page_number": 59,
+    "book_page": 58
+  },
+  {
+    "name": "Early Onset Sepsis (EOS)",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
     "page_index": 59,
     "page_number": 60,
-    "book_page": 59,
-    "match_type": "EXACT_MATCH"
+    "book_page": 59
   },
   {
-    "name": "Umbilical Cord Care and delyed clamping",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "Despite prevention efforts, group B Streptococcus (GBS) has remained the most",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 60,
+    "page_number": 61,
+    "book_page": 60
+  },
+  {
+    "name": "appearing infants regardless of risk factors. With this approach, identification of",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 61,
+    "page_number": 62,
+    "book_page": 61
+  },
+  {
+    "name": "Lab Evaluation:",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 62,
+    "page_number": 63,
+    "book_page": 62
+  },
+  {
+    "name": "Other inflammatory markers",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 63,
+    "page_number": 64,
+    "book_page": 63
+  },
+  {
+    "name": "Treatment:",
+    "brand_names": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "see": "SECTION B: Normal Nursery & Well Newborn Protocols",
+    "page_index": 64,
+    "page_number": 65,
+    "book_page": 64
+  },
+  {
+    "name": "References:",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
     "page_index": 65,
     "page_number": 66,
-    "book_page": 65,
-    "match_type": "FALLBACK_OFFSET"
+    "book_page": 65
+  },
+  {
+    "name": "Delayed Cord Clamping and Umbilical Cord Care",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 66,
+    "page_number": 67,
+    "book_page": 66
+  },
+  {
+    "name": "C-section and Vaginal deliveries",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 67,
+    "page_number": 68,
+    "book_page": 67
+  },
+  {
+    "name": "PRETERM INFANT: <35 weeks gestation",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 69,
+    "page_number": 70,
+    "book_page": 69
+  },
+  {
+    "name": "Caesarean Section Delivery:",
+    "brand_names": "SECTION A: Labor Ward & Resuscitation",
+    "see": "SECTION A: Labor Ward & Resuscitation",
+    "page_index": 70,
+    "page_number": 71,
+    "book_page": 70
+  },
+  {
+    "name": "Resuscitation with an intact cord.",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 71,
+    "page_number": 72,
+    "book_page": 71
+  },
+  {
+    "name": "Neoreviews (2022) 23 (6): e388–e399.",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 72,
+    "page_number": 73,
+    "book_page": 72
   },
   {
     "name": "Neonatal Jaundice",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 73,
     "page_number": 74,
-    "book_page": 73,
-    "match_type": "EXACT_MATCH"
+    "book_page": 73
   },
   {
-    "name": "Neonatal cholestasis and liver disease",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "Clinical algorithm for pathologic indirect hyperbilirubinemia in the first 2 weeks of life",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 74,
+    "page_number": 75,
+    "book_page": 74
+  },
+  {
+    "name": "IVIG when there is immune hemolytic disease and bilirubin is 1-3 below exchange",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 75,
+    "page_number": 76,
+    "book_page": 75
+  },
+  {
+    "name": "Neurotoxicity risk factors:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 76,
+    "page_number": 77,
+    "book_page": 76
+  },
+  {
+    "name": "Phototherapy Guidelines for premature baby: each 1mg/dl = 18mmol/L",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 78,
+    "page_number": 79,
+    "book_page": 78
+  },
+  {
+    "name": "Approach to neonatal cholestasis",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 79,
     "page_number": 80,
-    "book_page": 79,
-    "match_type": "EXACT_MATCH"
+    "book_page": 79
+  },
+  {
+    "name": "Management:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 80,
+    "page_number": 81,
+    "book_page": 80
   },
   {
     "name": "Antenatal Diagnosis of Hydronephrosis",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 81,
     "page_number": 82,
-    "book_page": 81,
-    "match_type": "EXACT_MATCH"
+    "book_page": 81
+  },
+  {
+    "name": "Continue prophylaxis for VUR ≥grade 4 (marked dilatation of ureter and calyces) until",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 82,
+    "page_number": 83,
+    "book_page": 82
   },
   {
     "name": "Hypoglycemia",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 84,
     "page_number": 85,
-    "book_page": 84,
-    "match_type": "EXACT_MATCH"
+    "book_page": 84
   },
   {
-    "name": "Newbron falls",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "acid, propranolol, and conduction anesthetics), delayed feeding, and exogenous insulin",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 85,
+    "page_number": 86,
+    "book_page": 85
+  },
+  {
+    "name": "Clinical signs suggestive of hypoglycemia:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 86,
+    "page_number": 87,
+    "book_page": 86
+  },
+  {
+    "name": "Management of Hypoglycemia:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 87,
+    "page_number": 88,
+    "book_page": 87
+  },
+  {
+    "name": "Monitoring:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 88,
+    "page_number": 89,
+    "book_page": 88
+  },
+  {
+    "name": "Persistently low blood glucose measurement:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 89,
     "page_number": 90,
-    "book_page": 89,
-    "match_type": "FALLBACK_OFFSET"
+    "book_page": 89
   },
   {
-    "name": "Developmental care in normal nursery",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "name": "Dextrose gel:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 93,
+    "page_number": 94,
+    "book_page": 93
+  },
+  {
+    "name": "Newborn falls – Management Protocol",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 94,
+    "page_number": 95,
+    "book_page": 94
+  },
+  {
+    "name": "Conduct and document a detailed physical examination including pupil size, head",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 95,
+    "page_number": 96,
+    "book_page": 95
+  },
+  {
+    "name": "Altered conscious level",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 96,
+    "page_number": 97,
+    "book_page": 96
+  },
+  {
+    "name": "Developmental Care in Normal Newborn",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 97,
     "page_number": 98,
-    "book_page": 97,
-    "match_type": "EXACT_MATCH"
+    "book_page": 97
+  },
+  {
+    "name": "Safe social and mental background of the caring persons/parents (not drug abusers, no",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 98,
+    "page_number": 99,
+    "book_page": 98
   },
   {
     "name": "Critical Congenital Heart Disease Screening",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
-    "page_index": 97,
-    "page_number": 98,
-    "book_page": 97,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 99,
+    "page_number": 100,
+    "book_page": 99
+  },
+  {
+    "name": "Timing / best practice",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 100,
+    "page_number": 101,
+    "book_page": 100
+  },
+  {
+    "name": ") Repeat Result…",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 101,
+    "page_number": 102,
+    "book_page": 101
   },
   {
     "name": "Neonatal Conjunctivitis",
-    "brand_names": "SECTION B: Normal Nursery and Well Newborn Protocols",
-    "see": "Section: SECTION B: Normal Nursery and Well Newborn Protocols",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 104,
     "page_number": 105,
-    "book_page": 104,
-    "match_type": "EXACT_MATCH"
+    "book_page": 104
   },
   {
-    "name": "Neonatal Intensive Care Protocols",
-    "brand_names": "SECTION C: Neonatal Intensive Care Protocols",
-    "see": "Section: SECTION C: Neonatal Intensive Care Protocols",
-    "page_index": 109,
-    "page_number": 110,
-    "book_page": 109,
-    "match_type": "EXACT_MATCH"
+    "name": "Investigation:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 105,
+    "page_number": 106,
+    "book_page": 105
   },
   {
-    "name": "Admission, Discharge and Referral Protocols",
-    "brand_names": "PART I: Admission, Discharge and Referral Protocols",
-    "see": "Section: PART I: Admission, Discharge and Referral Protocols",
-    "page_index": 109,
-    "page_number": 110,
-    "book_page": 109,
-    "match_type": "EXACT_MATCH"
+    "name": "Established/systemic",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 106,
+    "page_number": 107,
+    "book_page": 106
   },
   {
-    "name": "Referral Protocol among Palestinian Hospitals in the West Bank and Gaza",
-    "brand_names": "PART I: Admission, Discharge and Referral Protocols",
-    "see": "Section: PART I: Admission, Discharge and Referral Protocols",
+    "name": "If systemically unwell, 14 days of IV erythromycin is recommened",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 107,
+    "page_number": 108,
+    "book_page": 107
+  },
+  {
+    "name": "Isolation",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 108,
+    "page_number": 109,
+    "book_page": 108
+  },
+  {
+    "name": "Referral Protocol among Palestinian Hospitals in the West",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
     "page_index": 110,
     "page_number": 111,
-    "book_page": 110,
-    "match_type": "EXACT_MATCH"
+    "book_page": 110
   },
   {
-    "name": "Transport Protocol",
-    "brand_names": "PART I: Admission, Discharge and Referral Protocols",
-    "see": "Section: PART I: Admission, Discharge and Referral Protocols",
+    "name": "Guideline for referral of neonates and pregnant women",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
+    "page_index": 111,
+    "page_number": 112,
+    "book_page": 111
+  },
+  {
+    "name": "Referrals of Newborns",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
+    "page_index": 112,
+    "page_number": 113,
+    "book_page": 112
+  },
+  {
+    "name": "Transport",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
     "page_index": 113,
     "page_number": 114,
-    "book_page": 113,
-    "match_type": "EXACT_MATCH"
+    "book_page": 113
+  },
+  {
+    "name": "Transport:",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
+    "page_index": 114,
+    "page_number": 115,
+    "book_page": 114
+  },
+  {
+    "name": "Neonatal Transport Checklist",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
+    "page_index": 115,
+    "page_number": 116,
+    "book_page": 115
+  },
+  {
+    "name": "Discharge Summary __________________",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
+    "page_index": 116,
+    "page_number": 117,
+    "book_page": 116
   },
   {
     "name": "Admission Criteria to NICU",
-    "brand_names": "PART I: Admission, Discharge and Referral Protocols",
-    "see": "Section: PART I: Admission, Discharge and Referral Protocols",
-    "page_index": 110,
-    "page_number": 111,
-    "book_page": 110,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
+    "page_index": 117,
+    "page_number": 118,
+    "book_page": 117
   },
   {
     "name": "Discharge Criteria from NICU:",
-    "brand_names": "PART I: Admission, Discharge and Referral Protocols",
-    "see": "Section: PART I: Admission, Discharge and Referral Protocols",
+    "brand_names": "PART I: Admission, Discharge & Referral",
+    "see": "PART I: Admission, Discharge & Referral",
     "page_index": 118,
     "page_number": 119,
-    "book_page": 118,
-    "match_type": "EXACT_MATCH"
-  },
-  {
-    "name": "Prematurity and Care of Premature Baby Protocols",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 119,
-    "page_number": 120,
-    "book_page": 119,
-    "match_type": "EXACT_MATCH"
+    "book_page": 118
   },
   {
     "name": "Babies Born at Margins of Viability",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
     "page_index": 120,
     "page_number": 121,
-    "book_page": 120,
-    "match_type": "EXACT_MATCH"
+    "book_page": 120
   },
   {
-    "name": "Bundle of care  and golden hour pracitces for  Babies Born <32 Weeks",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "name": "Discuss with parents national and local statistical evidence for survival in babies with",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 121,
+    "page_number": 122,
+    "book_page": 121
+  },
+  {
+    "name": "American College of Obstetricians and Gynecologists, Society for Maternal-Fetal",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 122,
+    "page_number": 123,
+    "book_page": 122
+  },
+  {
+    "name": "Bundle of care and Golden hour practices for babies born",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
     "page_index": 123,
     "page_number": 124,
-    "book_page": 123,
-    "match_type": "EXACT_MATCH"
+    "book_page": 123
+  },
+  {
+    "name": "Suction ( bulb, syringe catheters,OG tube,",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 124,
+    "page_number": 125,
+    "book_page": 124
+  },
+  {
+    "name": "Golden hour Algorithm for Premature Babies Born <30 Weeks",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 125,
+    "page_number": 126,
+    "book_page": 125
+  },
+  {
+    "name": "Immediate Resuscitation (all babies <32 weeks)",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 126,
+    "page_number": 127,
+    "book_page": 126
+  },
+  {
+    "name": "Beyond Delivery – first 72 hours:",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 127,
+    "page_number": 128,
+    "book_page": 127
+  },
+  {
+    "name": "Continue to handle after good washing of hands, including ETT",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 128,
+    "page_number": 129,
+    "book_page": 128
+  },
+  {
+    "name": "skin good",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 129,
+    "page_number": 130,
+    "book_page": 129
+  },
+  {
+    "name": "Golden hour Checklist:",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 130,
+    "page_number": 131,
+    "book_page": 130
+  },
+  {
+    "name": "Baby’s name",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 131,
+    "page_number": 132,
+    "book_page": 131
+  },
+  {
+    "name": "References",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 132,
+    "page_number": 133,
+    "book_page": 132
   },
   {
     "name": "Pain Management in NICU",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
     "page_index": 133,
     "page_number": 134,
-    "book_page": 133,
-    "match_type": "EXACT_MATCH"
+    "book_page": 133
+  },
+  {
+    "name": "actions for 30",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 134,
+    "page_number": 135,
+    "book_page": 134
+  },
+  {
+    "name": "Ineffective if not given orally.",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 135,
+    "page_number": 136,
+    "book_page": 135
+  },
+  {
+    "name": "Auckland District Health Board,",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 136,
+    "page_number": 137,
+    "book_page": 136
   },
   {
     "name": "Developmental Care for Premature Babies",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
     "page_index": 137,
     "page_number": 138,
-    "book_page": 137,
-    "match_type": "EXACT_MATCH"
+    "book_page": 137
+  },
+  {
+    "name": "care has been shown to:",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 138,
+    "page_number": 139,
+    "book_page": 138
+  },
+  {
+    "name": "Reduce light levels generally in the nursery, maintaining a safe level for accurate",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 139,
+    "page_number": 140,
+    "book_page": 139
+  },
+  {
+    "name": "Staffing practices",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 140,
+    "page_number": 141,
+    "book_page": 140
   },
   {
     "name": "Retinopathy of Prematurity",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
     "page_index": 141,
     "page_number": 142,
-    "book_page": 141,
-    "match_type": "EXACT_MATCH"
+    "book_page": 141
   },
   {
-    "name": "PART III – Respiratory Problems and Ventilation",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 146,
-    "page_number": 147,
-    "book_page": 146,
-    "match_type": "EXACT_MATCH"
+    "name": "Partial Retinal Detachment beginning at the ridge, not involving macula",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 142,
+    "page_number": 143,
+    "book_page": 142
+  },
+  {
+    "name": "All babies <32 weeks’ gestation age or birth weight <1501 g should have their first",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 143,
+    "page_number": 144,
+    "book_page": 143
+  },
+  {
+    "name": "For preparation of babies prior to screening:",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 144,
+    "page_number": 145,
+    "book_page": 144
+  },
+  {
+    "name": "Al-Amro SA et. al Practical Guidelines for Screening and Treatment of Retinopathy of",
+    "brand_names": "PART II: Prematurity & Care of Premature Baby",
+    "see": "PART II: Prematurity & Care of Premature Baby",
+    "page_index": 145,
+    "page_number": 146,
+    "book_page": 145
   },
   {
     "name": "Neonatal Respiratory Distress syndrome",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 147,
     "page_number": 148,
-    "book_page": 147,
-    "match_type": "EXACT_MATCH"
+    "book_page": 147
   },
   {
-    "name": "Meconium Aspiration syndrome",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 9,
-    "page_number": 10,
-    "book_page": 9,
-    "match_type": "EXACT_MATCH"
+    "name": "which inform these guidelines",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 148,
+    "page_number": 149,
+    "book_page": 148
+  },
+  {
+    "name": "Here are the summary of recommendations regarding RDS management in premature",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 149,
+    "page_number": 150,
+    "book_page": 149
+  },
+  {
+    "name": "Start CPAP or (s) NIPPV as soon as possible in all babies at risk of RDS. HFNC can",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 150,
+    "page_number": 151,
+    "book_page": 150
+  },
+  {
+    "name": "Rimensberger P, Pediatric and Neonatal Mechanical Ventilation: From Basic to",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 151,
+    "page_number": 152,
+    "book_page": 151
+  },
+  {
+    "name": "Meconium Aspiration Syndrome",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 152,
+    "page_number": 153,
+    "book_page": 152
+  },
+  {
+    "name": "MANAGEMENT IN NICU",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 153,
+    "page_number": 154,
+    "book_page": 153
+  },
+  {
+    "name": "Clinic radiological observation in MAS NIH 2018",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 154,
+    "page_number": 155,
+    "book_page": 154
   },
   {
     "name": "Mechanical Ventilation and Oxygen Therapy",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 155,
     "page_number": 156,
-    "book_page": 155,
-    "match_type": "EXACT_MATCH"
+    "book_page": 155
+  },
+  {
+    "name": "During pressure ventilation, tidal volume (Vt) is proportional to Peak Inspiratory",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 156,
+    "page_number": 157,
+    "book_page": 156
+  },
+  {
+    "name": "Apply Physiology to Ventilation:",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 157,
+    "page_number": 158,
+    "book_page": 157
+  },
+  {
+    "name": "Advantages:",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 159,
+    "page_number": 160,
+    "book_page": 159
   },
   {
     "name": "Continuous Positive Airway Pressure (CPAP)",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 155,
-    "page_number": 156,
-    "book_page": 155,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 160,
+    "page_number": 161,
+    "book_page": 160
+  },
+  {
+    "name": "Pressure range",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 161,
+    "page_number": 162,
+    "book_page": 161
+  },
+  {
+    "name": "If no deterioration, discontinue CPAP after 24 hours of 4 cm H",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 162,
+    "page_number": 163,
+    "book_page": 162
   },
   {
     "name": "High Frequency Oscillatory Ventilation (HFOV)",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 155,
-    "page_number": 156,
-    "book_page": 155,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 163,
+    "page_number": 164,
+    "book_page": 163
+  },
+  {
+    "name": "The wobble superimposed around the MAP achieves",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 164,
+    "page_number": 165,
+    "book_page": 164
+  },
+  {
+    "name": "Increase FiO₂ following suctioning procedure.",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 165,
+    "page_number": 166,
+    "book_page": 165
   },
   {
     "name": "Surfactant Replacement Therapy",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 167,
     "page_number": 168,
-    "book_page": 167,
-    "match_type": "EXACT_MATCH"
+    "book_page": 167
+  },
+  {
+    "name": "Procedure",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 168,
+    "page_number": 169,
+    "book_page": 168
   },
   {
     "name": "Apnea of Prematurity",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 169,
     "page_number": 170,
-    "book_page": 169,
-    "match_type": "EXACT_MATCH"
+    "book_page": 169
   },
   {
-    "name": "Chronic Lung Disease",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 160,
-    "page_number": 161,
-    "book_page": 160,
-    "match_type": "EXACT_MATCH"
+    "name": "Bag and mask ventilation if still no response, using the amount of oxygen the infant",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 170,
+    "page_number": 171,
+    "book_page": 170
+  },
+  {
+    "name": "Gaza Neonatal Network, Apnea of Prematurity, Gaza Neonatal Network Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 171,
+    "page_number": 172,
+    "book_page": 171
+  },
+  {
+    "name": "Chronic Lung Disease or BPD",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 172,
+    "page_number": 173,
+    "book_page": 172
+  },
+  {
+    "name": "Corticosteroids",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 173,
+    "page_number": 174,
+    "book_page": 173
+  },
+  {
+    "name": "Eichenwald EC,",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 174,
+    "page_number": 175,
+    "book_page": 174
   },
   {
     "name": "Air Leak Syndromes",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 165,
-    "page_number": 166,
-    "book_page": 165,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 175,
+    "page_number": 176,
+    "book_page": 175
   },
   {
-    "name": "Persistent Pulmonary Hypertension of the Newborn (PPHN)",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 160,
-    "page_number": 161,
-    "book_page": 160,
-    "match_type": "FALLBACK_OFFSET"
+    "name": "With tension pneumothorax, compression of major veins and decreased cardiac",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 176,
+    "page_number": 177,
+    "book_page": 176
   },
   {
-    "name": "Congenital Diaphragmatic Hernia (CDH)",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "name": "Clinical manifestations",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 177,
+    "page_number": 178,
+    "book_page": 177
+  },
+  {
+    "name": "Gomella TL et al.,",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 178,
+    "page_number": 179,
+    "book_page": 178
+  },
+  {
+    "name": "Persistent Pulmonary Hypertension of the Newborn",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 179,
     "page_number": 180,
-    "book_page": 179,
-    "match_type": "EXACT_MATCH"
+    "book_page": 179
+  },
+  {
+    "name": "Echocardiography will usually demonstrate features of raised pulmonary pressure,",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 180,
+    "page_number": 181,
+    "book_page": 180
+  },
+  {
+    "name": "Optimal lung expansion is essential for adequate oxygenation as well as the effective",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 181,
+    "page_number": 182,
+    "book_page": 181
+  },
+  {
+    "name": "Assure adequate systemic blood pressure: give inotropes judiciously, aim for normal",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 182,
+    "page_number": 183,
+    "book_page": 182
+  },
+  {
+    "name": "flow",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 183,
+    "page_number": 184,
+    "book_page": 183
+  },
+  {
+    "name": "Midazolam (0.2 mg/kg IV x1, per BWH NICU DAG) adds synergy with analgesia. If",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 184,
+    "page_number": 185,
+    "book_page": 184
+  },
+  {
+    "name": "If OI remains > 25 within 2-3 hours of initiating NO therapy and ventilator",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 185,
+    "page_number": 186,
+    "book_page": 185
+  },
+  {
+    "name": "Baby born ≥34 weeks or ≥2 kg with PPHN",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 186,
+    "page_number": 187,
+    "book_page": 186
+  },
+  {
+    "name": "Diagnosis and Management of the Infant with Suspected or Known Pulmonary",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 187,
+    "page_number": 188,
+    "book_page": 187
+  },
+  {
+    "name": "cause deterioration as air is delivered into herniated gut resulting in cardiorespiratory",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 188,
+    "page_number": 189,
+    "book_page": 188
+  },
+  {
+    "name": "Monitor pre and post ductal SpO₂.",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 189,
+    "page_number": 190,
+    "book_page": 189
+  },
+  {
+    "name": "References;",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 190,
+    "page_number": 191,
+    "book_page": 190
   },
   {
     "name": "Congenital Chylothorax",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 191,
     "page_number": 192,
-    "book_page": 191,
-    "match_type": "EXACT_MATCH"
+    "book_page": 191
+  },
+  {
+    "name": "After 5 days conservative management if fails to resolve, start Octreotide (1-10",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 192,
+    "page_number": 193,
+    "book_page": 192
   },
   {
     "name": "Hydrops Fetalis",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 193,
     "page_number": 194,
-    "book_page": 193,
-    "match_type": "EXACT_MATCH"
+    "book_page": 193
+  },
+  {
+    "name": "An expert team, including a neonatal consultant must attend delivery of a baby",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 194,
+    "page_number": 195,
+    "book_page": 194
   },
   {
     "name": "Pulmonary Hemorrhage in Premature Infants",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
     "page_index": 195,
     "page_number": 196,
-    "book_page": 195,
-    "match_type": "EXACT_MATCH"
+    "book_page": 195
   },
   {
-    "name": "Babies Affected by Intrauterine Growth Restriction (IUGR)",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 175,
-    "page_number": 176,
-    "book_page": 175,
-    "match_type": "FALLBACK_OFFSET"
+    "name": "Babies Affected by Intrauterine Growth Restriction",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 196,
+    "page_number": 197,
+    "book_page": 196
+  },
+  {
+    "name": "Reference:",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 197,
+    "page_number": 198,
+    "book_page": 197
   },
   {
     "name": "Late Preterm Infant – Care and Management",
-    "brand_names": "PART II: Prematurity and Care of Premature Baby Protocols",
-    "see": "Section: PART II: Prematurity and Care of Premature Baby Protocols",
-    "page_index": 177,
-    "page_number": 178,
-    "book_page": 177,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 198,
+    "page_number": 199,
+    "book_page": 198
   },
   {
-    "name": "Cardiovascular Problems",
-    "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
-    "page_index": 193,
-    "page_number": 194,
-    "book_page": 193,
-    "match_type": "EXACT_MATCH"
+    "name": "Identify maternal or fetal risk factors that may impact the infant's ability to transition",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 199,
+    "page_number": 200,
+    "book_page": 199
+  },
+  {
+    "name": "Breastfed babies should not be offered complementary feeds unless frequent (at least 3",
+    "brand_names": "PART III: Respiratory Problems",
+    "see": "PART III: Respiratory Problems",
+    "page_index": 200,
+    "page_number": 201,
+    "book_page": 200
   },
   {
     "name": "Hypotension in Neonatal Population",
     "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 202,
     "page_number": 203,
-    "book_page": 202,
-    "match_type": "EXACT_MATCH"
+    "book_page": 202
+  },
+  {
+    "name": "grams",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 203,
+    "page_number": 204,
+    "book_page": 203
+  },
+  {
+    "name": "Monitor Core to peripheral body temperature gap",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 204,
+    "page_number": 205,
+    "book_page": 204
+  },
+  {
+    "name": "Not for routine use. Consider in preterm infants with refractory",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 205,
+    "page_number": 206,
+    "book_page": 205
   },
   {
     "name": "Duct-Dependent Congenital Heart Disease Lesions",
     "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 206,
     "page_number": 207,
-    "book_page": 206,
-    "match_type": "EXACT_MATCH"
+    "book_page": 206
+  },
+  {
+    "name": "Sepsis, bleeding, dehydration, metabolic",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 207,
+    "page_number": 208,
+    "book_page": 207
+  },
+  {
+    "name": "‘Classic’ appearance (e.g. ‛boot-shaped’ heart) is unusual",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 208,
+    "page_number": 209,
+    "book_page": 208
+  },
+  {
+    "name": "Unless access extremely difficult, avoid umbilical venous line [cardiac unit",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 209,
+    "page_number": 210,
+    "book_page": 209
+  },
+  {
+    "name": "Cool peripheries.",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 210,
+    "page_number": 211,
+    "book_page": 210
   },
   {
     "name": "Patent Ductus Arteriosus",
     "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
-    "page_index": 189,
-    "page_number": 190,
-    "book_page": 189,
-    "match_type": "EXACT_MATCH"
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 211,
+    "page_number": 212,
+    "book_page": 211
+  },
+  {
+    "name": "Volume loading of left atrium (LA/aorta ratio >1.5),",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 212,
+    "page_number": 213,
+    "book_page": 212
+  },
+  {
+    "name": "Calculate carefully and prescribe individually on single dose part of prescription",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 213,
+    "page_number": 214,
+    "book_page": 213
+  },
+  {
+    "name": "Creatinine (maintained <120 micromol/L)",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 214,
+    "page_number": 215,
+    "book_page": 214
+  },
+  {
+    "name": "cardiac center to consider closure.",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 215,
+    "page_number": 216,
+    "book_page": 215
   },
   {
     "name": "Supraventricular Tachycardia",
     "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
-    "page_index": 206,
-    "page_number": 207,
-    "book_page": 206,
-    "match_type": "EXACT_MATCH"
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 217,
+    "page_number": 218,
+    "book_page": 217
   },
   {
-    "name": "Shock",
+    "name": "Capillary refill.",
     "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
-    "page_index": 195,
-    "page_number": 196,
-    "book_page": 195,
-    "match_type": "EXACT_MATCH"
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 218,
+    "page_number": 219,
+    "book_page": 218
   },
   {
-    "name": "Hypertension in Neonatal Population",
+    "name": "Vagal maneuvers",
     "brand_names": "PART IV: Cardiovascular Problems",
-    "see": "Section: PART IV: Cardiovascular Problems",
-    "page_index": 202,
-    "page_number": 203,
-    "book_page": 202,
-    "match_type": "FALLBACK_OFFSET"
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 220,
+    "page_number": 221,
+    "book_page": 220
+  },
+  {
+    "name": "https://www.pcics.org/wp-",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 221,
+    "page_number": 222,
+    "book_page": 221
+  },
+  {
+    "name": "Myocardial dysfunction, abnormal peripheral vasoregulation and hypovolemia leading to",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 222,
+    "page_number": 223,
+    "book_page": 222
+  },
+  {
+    "name": "intervention. - Interventions should be based after carefully considering the underlying",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 224,
+    "page_number": 225,
+    "book_page": 224
+  },
+  {
+    "name": "Figure 1",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 225,
+    "page_number": 226,
+    "book_page": 225
+  },
+  {
+    "name": "Table 2",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 226,
+    "page_number": 227,
+    "book_page": 226
+  },
+  {
+    "name": "Neonatal Hypertension",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 227,
+    "page_number": 228,
+    "book_page": 227
+  },
+  {
+    "name": "This guideline refers to evaluation of neonatal hypertension, make recommendations",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 228,
+    "page_number": 229,
+    "book_page": 228
+  },
+  {
+    "name": "It is important to have a strategy for severe hypertension which may require to be",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 229,
+    "page_number": 230,
+    "book_page": 229
+  },
+  {
+    "name": "Refrences:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 230,
+    "page_number": 231,
+    "book_page": 230
   },
   {
     "name": "Gastrointestinal Problems and Nutrition",
-    "brand_names": "PART V: Gastrointestinal Problems and Nutrition",
-    "see": "Section: PART V: Gastrointestinal Problems and Nutrition",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 231,
     "page_number": 232,
-    "book_page": 231,
-    "match_type": "EXACT_MATCH"
+    "book_page": 231
   },
   {
     "name": "Total Parenteral Nutrition:",
-    "brand_names": "PART V: Gastrointestinal Problems and Nutrition",
-    "see": "Section: PART V: Gastrointestinal Problems and Nutrition",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 232,
     "page_number": 233,
-    "book_page": 232,
-    "match_type": "EXACT_MATCH"
+    "book_page": 232
+  },
+  {
+    "name": "Fat: 9 kcal/gm",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 233,
+    "page_number": 234,
+    "book_page": 233
+  },
+  {
+    "name": "Ammonia",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 234,
+    "page_number": 235,
+    "book_page": 234
   },
   {
     "name": "Feeding Protocol",
-    "brand_names": "PART V: Gastrointestinal Problems and Nutrition",
-    "see": "Section: PART V: Gastrointestinal Problems and Nutrition",
-    "page_index": 128,
-    "page_number": 129,
-    "book_page": 128,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 235,
+    "page_number": 236,
+    "book_page": 235
+  },
+  {
+    "name": "Naso-jejunal feeding not recommended but can be considered for preterm",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 236,
+    "page_number": 237,
+    "book_page": 236
+  },
+  {
+    "name": "Volume 25-50% of volume given since last replacement of residual?",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 237,
+    "page_number": 238,
+    "book_page": 237
+  },
+  {
+    "name": "Patole S, McGlone L, Muller R. Virtual Elimination of Necrotizing Enterocolitis for 5",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 238,
+    "page_number": 239,
+    "book_page": 238
   },
   {
     "name": "Breast Milk Fortification",
-    "brand_names": "PART V: Gastrointestinal Problems and Nutrition",
-    "see": "Section: PART V: Gastrointestinal Problems and Nutrition",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 239,
     "page_number": 240,
-    "book_page": 239,
-    "match_type": "EXACT_MATCH"
+    "book_page": 239
+  },
+  {
+    "name": "Energy requirements:",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 240,
+    "page_number": 241,
+    "book_page": 240
+  },
+  {
+    "name": "Guideline for initiation and advancement of enteral feeding:",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 242,
+    "page_number": 243,
+    "book_page": 242
   },
   {
     "name": "Necrotizing Enterocolitis (NEC)",
-    "brand_names": "PART V: Gastrointestinal Problems and Nutrition",
-    "see": "Section: PART V: Gastrointestinal Problems and Nutrition",
-    "page_index": 212,
-    "page_number": 213,
-    "book_page": 212,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 243,
+    "page_number": 244,
+    "book_page": 243
+  },
+  {
+    "name": "Confirmed NEC in a sick/clinically deteriorating infant requires urgent resuscitation and",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 244,
+    "page_number": 245,
+    "book_page": 244
+  },
+  {
+    "name": "AXR showing absence of bowel gas-consider elective discussion with surgical team",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 245,
+    "page_number": 246,
+    "book_page": 245
+  },
+  {
+    "name": "electrolytes (twice daily if condition unstable).",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 247,
+    "page_number": 248,
+    "book_page": 247
+  },
+  {
+    "name": "bifidobacteria and appear to alter the consistency and frequency of stools, but their",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 248,
+    "page_number": 249,
+    "book_page": 248
   },
   {
     "name": "Liver Dysfunction in Neonates",
-    "brand_names": "PART V: Gastrointestinal Problems and Nutrition",
-    "see": "Section: PART V: Gastrointestinal Problems and Nutrition",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 249,
     "page_number": 250,
-    "book_page": 249,
-    "match_type": "EXACT_MATCH"
+    "book_page": 249
   },
   {
-    "name": "Hematology",
-    "brand_names": "PART VI: Hematology",
-    "see": "Section: PART VI: Hematology",
-    "page_index": 252,
-    "page_number": 253,
-    "book_page": 252,
-    "match_type": "EXACT_MATCH"
+    "name": "If metabolic disorder is suspected, plasma lactate, plasma and urine amino acids, and",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 250,
+    "page_number": 251,
+    "book_page": 250
   },
   {
     "name": "Blood Group Incompatibility",
-    "brand_names": "PART VI: Hematology",
-    "see": "Section: PART VI: Hematology",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 253,
     "page_number": 254,
-    "book_page": 253,
-    "match_type": "EXACT_MATCH"
+    "book_page": 253
+  },
+  {
+    "name": "Intravenous immunoglobulin (IVIG)",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 254,
+    "page_number": 255,
+    "book_page": 254
   },
   {
     "name": "Coagulopathy in Newborns",
-    "brand_names": "PART VI: Hematology",
-    "see": "Section: PART VI: Hematology",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 256,
     "page_number": 257,
-    "book_page": 256,
-    "match_type": "EXACT_MATCH"
+    "book_page": 256
+  },
+  {
+    "name": "A specific bleeding disorder should be suspected in infants with bleeding in healthy",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 257,
+    "page_number": 258,
+    "book_page": 257
+  },
+  {
+    "name": "hemorrhage, grade 4 IVH).",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 258,
+    "page_number": 259,
+    "book_page": 258
+  },
+  {
+    "name": "There is evidence that routine use of FFP for fluid boluses/blood pressure support for",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 259,
+    "page_number": 260,
+    "book_page": 259
+  },
+  {
+    "name": "The majority of these infants present with intracranial hemorrhage. The incidence",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 260,
+    "page_number": 261,
+    "book_page": 260
+  },
+  {
+    "name": "Platelets",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 261,
+    "page_number": 262,
+    "book_page": 261
   },
   {
     "name": "Polycythemia in Newborn",
-    "brand_names": "PART VI: Hematology",
-    "see": "Section: PART VI: Hematology",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 262,
     "page_number": 263,
-    "book_page": 262,
-    "match_type": "EXACT_MATCH"
+    "book_page": 262
+  },
+  {
+    "name": "Venous Full Blood Count",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 263,
+    "page_number": 264,
+    "book_page": 263
   },
   {
     "name": "Neonatal Thrombocytopenia",
-    "brand_names": "PART VI: Hematology",
-    "see": "Section: PART VI: Hematology",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 264,
     "page_number": 265,
-    "book_page": 264,
-    "match_type": "EXACT_MATCH"
+    "book_page": 264
+  },
+  {
+    "name": "Neonates <1000 g and <7 days",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 265,
+    "page_number": 266,
+    "book_page": 265
   },
   {
     "name": "Blood Transfusion in NICU",
-    "brand_names": "PART VI: Hematology",
-    "see": "Section: PART VI: Hematology",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 266,
     "page_number": 267,
-    "book_page": 266,
-    "match_type": "EXACT_MATCH"
+    "book_page": 266
   },
   {
-    "name": "Infectious Diseases",
-    "brand_names": "PART VII: Infectious Diseases",
-    "see": "Section: PART VII: Infectious Diseases",
-    "page_index": 65,
-    "page_number": 66,
-    "book_page": 65,
-    "match_type": "EXACT_MATCH"
+    "name": "managed with intra-uterine transfusions).",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 267,
+    "page_number": 268,
+    "book_page": 267
+  },
+  {
+    "name": "Infected blood",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 268,
+    "page_number": 269,
+    "book_page": 268
+  },
+  {
+    "name": "Auckland District Health Board, Newborn Services Clinical Guideline, NZ, 2018",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 269,
+    "page_number": 270,
+    "book_page": 269
   },
   {
     "name": "Late Onset Neonatal Infections (after 72 Hours of Age)",
     "brand_names": "PART VII: Infectious Diseases",
-    "see": "Section: PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
     "page_index": 271,
     "page_number": 272,
-    "book_page": 271,
-    "match_type": "EXACT_MATCH"
+    "book_page": 271
+  },
+  {
+    "name": "aspirates/vomiting; loose stools.",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 272,
+    "page_number": 273,
+    "book_page": 272
+  },
+  {
+    "name": "For infants failing to improve after 24-48 hours, consider the following:",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 273,
+    "page_number": 274,
+    "book_page": 273
+  },
+  {
+    "name": "meningitis, use high doses of penicillin (450,000-500,000 U/kg/day) or ampicillin (150-",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 274,
+    "page_number": 275,
+    "book_page": 274
+  },
+  {
+    "name": "Pilling E.,",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 275,
+    "page_number": 276,
+    "book_page": 275
   },
   {
     "name": "Maternal Varicella",
     "brand_names": "PART VII: Infectious Diseases",
-    "see": "Section: PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
     "page_index": 276,
     "page_number": 277,
-    "book_page": 276,
-    "match_type": "EXACT_MATCH"
+    "book_page": 276
+  },
+  {
+    "name": "If mother develops chickenpox rash, send swab from base of vesicle in viral",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 277,
+    "page_number": 278,
+    "book_page": 277
+  },
+  {
+    "name": "If VZIG not available or IM injection contraindicated, give 0.2 g/kg IVIG (less",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 278,
+    "page_number": 279,
+    "book_page": 278
+  },
+  {
+    "name": "Staff:",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 280,
+    "page_number": 281,
+    "book_page": 280
   },
   {
     "name": "RSV Prophylaxis for Prevention of Bronchiolitis",
     "brand_names": "PART VII: Infectious Diseases",
-    "see": "Section: PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
     "page_index": 281,
     "page_number": 282,
-    "book_page": 281,
-    "match_type": "EXACT_MATCH"
+    "book_page": 281
+  },
+  {
+    "name": "Insufficient data are available to recommend palivizumab prophylaxis for children",
+    "brand_names": "PART VII: Infectious Diseases",
+    "see": "PART VII: Infectious Diseases",
+    "page_index": 282,
+    "page_number": 283,
+    "book_page": 282
   },
   {
     "name": "Neurology",
-    "brand_names": "PART VIII: Neurology",
-    "see": "Section: PART VIII: Neurology",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
     "page_index": 283,
     "page_number": 284,
-    "book_page": 283,
-    "match_type": "EXACT_MATCH"
+    "book_page": 283
   },
   {
     "name": "Cranial Ultrasonography",
-    "brand_names": "PART VIII: Neurology",
-    "see": "Section: PART VIII: Neurology",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
     "page_index": 284,
     "page_number": 285,
-    "book_page": 284,
-    "match_type": "EXACT_MATCH"
+    "book_page": 284
+  },
+  {
+    "name": "Neonatal encephalopathy/ischemic brain injury.",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 285,
+    "page_number": 286,
+    "book_page": 285
+  },
+  {
+    "name": "Documentation",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 286,
+    "page_number": 287,
+    "book_page": 286
   },
   {
     "name": "Hypoxic Ischemic Encephalopathy (HIE)",
-    "brand_names": "PART VIII: Neurology",
-    "see": "Section: PART VIII: Neurology",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
     "page_index": 287,
     "page_number": 288,
-    "book_page": 287,
-    "match_type": "EXACT_MATCH"
+    "book_page": 287
+  },
+  {
+    "name": "Severity staging of HIE: (modified from Sarant-1976)",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 288,
+    "page_number": 289,
+    "book_page": 288
+  },
+  {
+    "name": "Head ultrasound soon after admission to rule out intracranial hemorrhage as it may",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 289,
+    "page_number": 290,
+    "book_page": 289
+  },
+  {
+    "name": "Timing:",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 290,
+    "page_number": 291,
+    "book_page": 290
+  },
+  {
+    "name": "function, coagulation, blood gases, lactate) every 12 hours;",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 291,
+    "page_number": 292,
+    "book_page": 291
+  },
+  {
+    "name": "Identification and selection of patients for cooling flowchart * ∞",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 292,
+    "page_number": 293,
+    "book_page": 292
   },
   {
     "name": "Intraventricular Hemorrhage (IVH):",
-    "brand_names": "PART VIII: Neurology",
-    "see": "Section: PART VIII: Neurology",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
     "page_index": 294,
     "page_number": 295,
-    "book_page": 294,
-    "match_type": "EXACT_MATCH"
+    "book_page": 294
+  },
+  {
+    "name": "Optimal obstetrical management",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 295,
+    "page_number": 296,
+    "book_page": 295
+  },
+  {
+    "name": "Bedside Clinical Guidelines Partnership,",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 296,
+    "page_number": 297,
+    "book_page": 296
   },
   {
     "name": "Neonatal Seizures",
-    "brand_names": "PART VIII: Neurology",
-    "see": "Section: PART VIII: Neurology",
-    "page_index": 271,
-    "page_number": 272,
-    "book_page": 271,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 297,
+    "page_number": 298,
+    "book_page": 297
   },
   {
-    "name": "Congenital Hypotonia",
-    "brand_names": "PART VIII: Neurology",
-    "see": "Section: PART VIII: Neurology",
+    "name": "EEG is the only way to identify electrographic seizures and to monitor response to",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 298,
+    "page_number": 299,
+    "book_page": 298
+  },
+  {
+    "name": "seizures.",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 299,
+    "page_number": 300,
+    "book_page": 299
+  },
+  {
+    "name": "The Bedside Clinical Guidelines Partnership in association with the West Midlands",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
     "page_index": 301,
     "page_number": 302,
-    "book_page": 301,
-    "match_type": "EXACT_MATCH"
+    "book_page": 301
   },
   {
-    "name": "Fluids and Electrolytes and Metabolic Disorders",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "page_index": 304,
-    "page_number": 305,
-    "book_page": 304,
-    "match_type": "EXACT_MATCH"
+    "name": "Any significant family history – affected parents or siblings, consanguinity, stillbirths,",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 302,
+    "page_number": 303,
+    "book_page": 302
+  },
+  {
+    "name": "+ At times babies with profound central hypotonia may have absent DTR, therefore absent",
+    "brand_names": "PART VIII: Neurology Protocols",
+    "see": "PART VIII: Neurology Protocols",
+    "page_index": 303,
+    "page_number": 304,
+    "book_page": 303
   },
   {
     "name": "IV Fluids Principles",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
     "page_index": 305,
     "page_number": 306,
-    "book_page": 305,
-    "match_type": "EXACT_MATCH"
+    "book_page": 305
+  },
+  {
+    "name": "Gradually falls over subsequent weeks.",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 306,
+    "page_number": 307,
+    "book_page": 306
+  },
+  {
+    "name": "Type of fluid",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 307,
+    "page_number": 308,
+    "book_page": 307
   },
   {
     "name": "Hyperglycemia in the Newborn",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
     "page_index": 308,
     "page_number": 309,
-    "book_page": 308,
-    "match_type": "EXACT_MATCH"
+    "book_page": 308
+  },
+  {
+    "name": "Do not",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 309,
+    "page_number": 310,
+    "book_page": 309
   },
   {
     "name": "Sodium Imbalances",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
     "page_index": 310,
     "page_number": 311,
-    "book_page": 310,
-    "match_type": "EXACT_MATCH"
+    "book_page": 310
+  },
+  {
+    "name": "Follow-up serum Na every 4-6 hours till correction",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 311,
+    "page_number": 312,
+    "book_page": 311
+  },
+  {
+    "name": "Use sodium chloride 30% (5 mmol/mL) diluted in maintenance fluids. Ensure bag is",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 312,
+    "page_number": 313,
+    "book_page": 312
+  },
+  {
+    "name": "Emergency phase (if signs of shock): 1st priority is to restore intravascular volume",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 313,
+    "page_number": 314,
+    "book_page": 313
+  },
+  {
+    "name": "Hypocalcemia should be corrected.",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 314,
+    "page_number": 315,
+    "book_page": 314
   },
   {
     "name": "Potassium Imbalances",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
     "page_index": 315,
     "page_number": 316,
-    "book_page": 315,
-    "match_type": "EXACT_MATCH"
+    "book_page": 315
+  },
+  {
+    "name": "If serum potassium still >7.0 mmol/L, give soluble insulin; start regular insulin",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 316,
+    "page_number": 317,
+    "book_page": 316
+  },
+  {
+    "name": "Increased amplitude and width of P wave",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 317,
+    "page_number": 318,
+    "book_page": 317
+  },
+  {
+    "name": "Oral supplementation should be given e.g. potassium chloride 1 mmol/kg – 12",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 318,
+    "page_number": 319,
+    "book_page": 318
   },
   {
     "name": "Approach to Newborn with Suspected Metabolic Disorder",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
     "page_index": 319,
     "page_number": 320,
-    "book_page": 319,
-    "match_type": "EXACT_MATCH"
+    "book_page": 319
+  },
+  {
+    "name": "Urine: color, odor, pH, glucose, ketones, reducing substances (positive for",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 320,
+    "page_number": 321,
+    "book_page": 320
+  },
+  {
+    "name": "Treat significant acidosis (pH<7.2 or base deficit > 12) with NaHCO",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 322,
+    "page_number": 323,
+    "book_page": 322
   },
   {
     "name": "Acute Kidney Injury",
-    "brand_names": "PART IX: Fluids and Electrolytes and Metabolic Disorders",
-    "see": "Section: PART IX: Fluids and Electrolytes and Metabolic Disorders",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
     "page_index": 323,
     "page_number": 324,
-    "book_page": 323,
-    "match_type": "EXACT_MATCH"
+    "book_page": 323
   },
   {
-    "name": "Common Surgical Problems",
-    "brand_names": "PART X: Common Surgical Problems",
-    "see": "Section: PART X: Common Surgical Problems",
-    "page_index": 328,
-    "page_number": 329,
-    "book_page": 328,
-    "match_type": "EXACT_MATCH"
+    "name": "Examine for: signs of dehydration, dysmorphic features, edema, renal masses, and",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 324,
+    "page_number": 325,
+    "book_page": 324
+  },
+  {
+    "name": "ACE-I",
+    "brand_names": "PART IX: Fluids & Electrolytes",
+    "see": "PART IX: Fluids & Electrolytes",
+    "page_index": 326,
+    "page_number": 327,
+    "book_page": 326
   },
   {
     "name": "Esophageal Atresia",
     "brand_names": "PART X: Common Surgical Problems",
-    "see": "Section: PART X: Common Surgical Problems",
-    "page_index": 8,
-    "page_number": 9,
-    "book_page": 8,
-    "match_type": "EXACT_MATCH"
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 329,
+    "page_number": 330,
+    "book_page": 329
+  },
+  {
+    "name": "Do not attempt a contrast esophagogram.",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 330,
+    "page_number": 331,
+    "book_page": 330
+  },
+  {
+    "name": "Visible oral secretions.",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 331,
+    "page_number": 332,
+    "book_page": 331
   },
   {
     "name": "Omphalocele",
     "brand_names": "PART X: Common Surgical Problems",
-    "see": "Section: PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
     "page_index": 332,
     "page_number": 333,
-    "book_page": 332,
-    "match_type": "EXACT_MATCH"
+    "book_page": 332
+  },
+  {
+    "name": "Using sterile gloves handle the bowel carefully to ensure it is not twisted or",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 333,
+    "page_number": 334,
+    "book_page": 333
+  },
+  {
+    "name": "Nurse the infant in a supine position. If the closure is only partial, herniated",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 334,
+    "page_number": 335,
+    "book_page": 334
   },
   {
     "name": "Gastroschisis",
     "brand_names": "PART X: Common Surgical Problems",
-    "see": "Section: PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
     "page_index": 335,
     "page_number": 336,
-    "book_page": 335,
-    "match_type": "EXACT_MATCH"
+    "book_page": 335
+  },
+  {
+    "name": "Assess color and alignment of bowel.",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 336,
+    "page_number": 337,
+    "book_page": 336
+  },
+  {
+    "name": "Place baby on side of defect and support bowel on a folded nappy just slightly under",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 337,
+    "page_number": 338,
+    "book_page": 337
   },
   {
     "name": "Myelomeningocele (MMC)",
     "brand_names": "PART X: Common Surgical Problems",
-    "see": "Section: PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
     "page_index": 338,
     "page_number": 339,
-    "book_page": 338,
-    "match_type": "EXACT_MATCH"
+    "book_page": 338
+  },
+  {
+    "name": "Document daily on centile chart:",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 339,
+    "page_number": 340,
+    "book_page": 339
   },
   {
     "name": "Inguinal Hernia",
     "brand_names": "PART X: Common Surgical Problems",
-    "see": "Section: PART X: Common Surgical Problems",
-    "page_index": 37,
-    "page_number": 38,
-    "book_page": 37,
-    "match_type": "EXACT_MATCH"
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 341,
+    "page_number": 342,
+    "book_page": 341
   },
   {
-    "name": "Nursing Protocols",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
-    "page_index": 14,
-    "page_number": 15,
-    "book_page": 14,
-    "match_type": "EXACT_MATCH"
+    "name": "Stabilize baby.",
+    "brand_names": "PART X: Common Surgical Problems",
+    "see": "PART X: Common Surgical Problems",
+    "page_index": 342,
+    "page_number": 343,
+    "book_page": 342
   },
   {
     "name": "Introducing IV Access",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 344,
     "page_number": 345,
-    "book_page": 344,
-    "match_type": "EXACT_MATCH"
+    "book_page": 344
+  },
+  {
+    "name": "Date and time.",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 345,
+    "page_number": 346,
+    "book_page": 345
+  },
+  {
+    "name": "Select vessel for cannulation. It is recommended to begin with more distal sites and",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 346,
+    "page_number": 347,
+    "book_page": 346
+  },
+  {
+    "name": "Discontinue IV immediately at any sign of local inflammation or cannula",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 347,
+    "page_number": 348,
+    "book_page": 347
   },
   {
     "name": "Arterial Puncture/Sampling",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 348,
     "page_number": 349,
-    "book_page": 348,
-    "match_type": "EXACT_MATCH"
+    "book_page": 348
+  },
+  {
+    "name": "If no blood flow is obtained or blood flow ceases, adjust depth of penetration or the",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 349,
+    "page_number": 350,
+    "book_page": 349
+  },
+  {
+    "name": "Pseudo-aneurysm following brachial artery puncture.",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 350,
+    "page_number": 351,
+    "book_page": 350
   },
   {
     "name": "Arterial Line Sampling",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
     "page_index": 351,
     "page_number": 352,
-    "book_page": 351,
-    "match_type": "EXACT_MATCH"
+    "book_page": 351
+  },
+  {
+    "name": "E. Post procedure care",
+    "brand_names": "PART V: Gastrointestinal & Nutrition",
+    "see": "PART V: Gastrointestinal & Nutrition",
+    "page_index": 352,
+    "page_number": 353,
+    "book_page": 352
   },
   {
     "name": "Heel Stick Capillary Blood Sampling",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 353,
     "page_number": 354,
-    "book_page": 353,
-    "match_type": "EXACT_MATCH"
+    "book_page": 353
+  },
+  {
+    "name": "Flick side of hematology microtube during collection process to activate anticoagulant and",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 355,
+    "page_number": 356,
+    "book_page": 355
   },
   {
     "name": "Extravasation Injury",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 356,
     "page_number": 357,
-    "book_page": 356,
-    "match_type": "EXACT_MATCH"
+    "book_page": 356
   },
   {
-    "name": "Line)",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
-    "page_index": 316,
-    "page_number": 317,
-    "book_page": 316,
-    "match_type": "EXACT_MATCH"
+    "name": "Grade 3 and 4 injuries have a greater potential for skin necrosis, compartment",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 357,
+    "page_number": 358,
+    "book_page": 357
+  },
+  {
+    "name": "Following irrigation treatment, review all injuries within 24 hours of extravasation",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 358,
+    "page_number": 359,
+    "book_page": 358
+  },
+  {
+    "name": "Central Line Procedures (Umbilical Venous Line,",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 359,
+    "page_number": 360,
+    "book_page": 359
+  },
+  {
+    "name": "Inspect vessels and identify the arteries, smaller and thicker walled, inferior to the",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 360,
+    "page_number": 361,
+    "book_page": 360
+  },
+  {
+    "name": "help) Apply gentle, steady pressure to insert the catheter to the required length. Some",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 361,
+    "page_number": 362,
+    "book_page": 361
+  },
+  {
+    "name": "Purpose",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 362,
+    "page_number": 363,
+    "book_page": 362
+  },
+  {
+    "name": "Discomfort during procedure.",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 363,
+    "page_number": 364,
+    "book_page": 363
   },
   {
     "name": "Preparation for Endotracheal Intubation",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 364,
     "page_number": 365,
-    "book_page": 364,
-    "match_type": "EXACT_MATCH"
+    "book_page": 364
+  },
+  {
+    "name": "Scissors.",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 365,
+    "page_number": 366,
+    "book_page": 365
+  },
+  {
+    "name": "Insert the ETT, pass through the cords, advancing no further when the entire black",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 366,
+    "page_number": 367,
+    "book_page": 366
   },
   {
     "name": "Care of Mechanically Ventilated Baby",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 368,
     "page_number": 369,
-    "book_page": 368,
-    "match_type": "EXACT_MATCH"
+    "book_page": 368
+  },
+  {
+    "name": "Patient has time to breathe out.",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 369,
+    "page_number": 370,
+    "book_page": 369
+  },
+  {
+    "name": "There may be water in the line causing the ventilator to trigger at times when the",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 370,
+    "page_number": 371,
+    "book_page": 370
   },
   {
     "name": "Suction",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
-    "page_index": 330,
-    "page_number": 331,
-    "book_page": 330,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 371,
+    "page_number": 372,
+    "book_page": 371
+  },
+  {
+    "name": "Sterile gloves",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 372,
+    "page_number": 373,
+    "book_page": 372
   },
   {
     "name": "Preparation for Chest Tube and Care of Chest Drains",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 373,
     "page_number": 374,
-    "book_page": 373,
-    "match_type": "EXACT_MATCH"
+    "book_page": 373
+  },
+  {
+    "name": "Connect drain to tubing ensuring the water level is correct, the drainage system is",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 374,
+    "page_number": 375,
+    "book_page": 374
   },
   {
     "name": "Blood Gas Monitoring",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 375,
     "page_number": 376,
-    "book_page": 375,
-    "match_type": "EXACT_MATCH"
+    "book_page": 375
   },
   {
-    "name": "Respiratory Care: Respiratory Assessment and Monitoring of Sick Newborn",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
-    "page_index": 335,
-    "page_number": 336,
-    "book_page": 335,
-    "match_type": "FALLBACK_OFFSET"
+    "name": "Respiratory Care: Respiratory Assessment and",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 376,
+    "page_number": 377,
+    "book_page": 376
+  },
+  {
+    "name": "By CP Monitor:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 377,
+    "page_number": 378,
+    "book_page": 377
+  },
+  {
+    "name": "Babies slow to wean off nasal CPAP",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 378,
+    "page_number": 379,
+    "book_page": 378
   },
   {
     "name": "Cooling Therapy for HIE – Nursing Perspectives",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 379,
     "page_number": 380,
-    "book_page": 379,
-    "match_type": "EXACT_MATCH"
+    "book_page": 379
+  },
+  {
+    "name": "B. Achieving hypothermia:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 380,
+    "page_number": 381,
+    "book_page": 380
+  },
+  {
+    "name": "Check stool/meconium for occult blood. Asphyxiated infants can have occult blood",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 381,
+    "page_number": 382,
+    "book_page": 381
   },
   {
     "name": "Neonatal Skin Care",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 382,
     "page_number": 383,
-    "book_page": 382,
-    "match_type": "EXACT_MATCH"
+    "book_page": 382
+  },
+  {
+    "name": "Do not completely remove vernix caeosa.",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 383,
+    "page_number": 384,
+    "book_page": 383
+  },
+  {
+    "name": "Follow hospital protocol or consider the following:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 384,
+    "page_number": 385,
+    "book_page": 384
+  },
+  {
+    "name": "Provide supplemental humidity:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 385,
+    "page_number": 386,
+    "book_page": 385
+  },
+  {
+    "name": "Use sparingly and only when necessary.",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 386,
+    "page_number": 387,
+    "book_page": 386
+  },
+  {
+    "name": "Diaper Dermatitis",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 387,
+    "page_number": 388,
+    "book_page": 387
+  },
+  {
+    "name": "Therapeutic Management",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 388,
+    "page_number": 389,
+    "book_page": 388
+  },
+  {
+    "name": "Gardner S et al.",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 389,
+    "page_number": 390,
+    "book_page": 389
   },
   {
     "name": "Thermoregulation and Neutral Thermal Environment",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 390,
     "page_number": 391,
-    "book_page": 390,
-    "match_type": "EXACT_MATCH"
+    "book_page": 390
+  },
+  {
+    "name": "Consequences of hypothermia or cold stress",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 391,
+    "page_number": 392,
+    "book_page": 391
+  },
+  {
+    "name": "Avoiding placement of incubators, warming tables and bassinets",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 392,
+    "page_number": 393,
+    "book_page": 392
+  },
+  {
+    "name": "Fig. A: Research-based algorithm for weaning from servo control to air control mode in",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 393,
+    "page_number": 394,
+    "book_page": 393
+  },
+  {
+    "name": "Fig. B:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 395,
+    "page_number": 396,
+    "book_page": 395
+  },
+  {
+    "name": "Fig. C:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 396,
+    "page_number": 397,
+    "book_page": 396
   },
   {
     "name": "Incubator Humidity",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
-    "page_index": 131,
-    "page_number": 132,
-    "book_page": 131,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 397,
+    "page_number": 398,
+    "book_page": 397
   },
   {
-    "name": "Early Preparation for Expected Admission of Premature or Sick Newborn",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "name": "Early Preparation for Expected Admission of Premature",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 398,
     "page_number": 399,
-    "book_page": 398,
-    "match_type": "EXACT_MATCH"
+    "book_page": 398
+  },
+  {
+    "name": "When the parents visit, make sure that they are welcomed, shown the layout of the unit and",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 400,
+    "page_number": 401,
+    "book_page": 400
   },
   {
     "name": "Prevention of IVH – Nursing Perspectives",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
     "page_index": 401,
     "page_number": 402,
-    "book_page": 401,
-    "match_type": "EXACT_MATCH"
+    "book_page": 401
+  },
+  {
+    "name": "Practice minimum handling of infants at high risk to avoid fluctuations in cerebral blood",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 402,
+    "page_number": 403,
+    "book_page": 402
   },
   {
     "name": "Common Medication Infusions",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
-    "page_index": 401,
-    "page_number": 402,
-    "book_page": 401,
-    "match_type": "EXACT_MATCH"
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 403,
+    "page_number": 404,
+    "book_page": 403
+  },
+  {
+    "name": "If no central IV access is available, the maximum concentration for infusion through a",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 404,
+    "page_number": 405,
+    "book_page": 404
+  },
+  {
+    "name": "Dobutamine is supplied either as solution or powder",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 405,
+    "page_number": 406,
+    "book_page": 405
+  },
+  {
+    "name": "Fentanyl",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 406,
+    "page_number": 407,
+    "book_page": 406
+  },
+  {
+    "name": "Dilution:",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 407,
+    "page_number": 408,
+    "book_page": 407
+  },
+  {
+    "name": "Morphine Sulphate",
+    "brand_names": "PART VI: Hematology Protocols",
+    "see": "PART VI: Hematology Protocols",
+    "page_index": 408,
+    "page_number": 409,
+    "book_page": 408
+  },
+  {
+    "name": "Monitor respiratory and cardiovascular status.",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 409,
+    "page_number": 410,
+    "book_page": 409
+  },
+  {
+    "name": "Adverse effects",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 410,
+    "page_number": 411,
+    "book_page": 410
+  },
+  {
+    "name": "Notes:",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 411,
+    "page_number": 412,
+    "book_page": 411
   },
   {
     "name": "Tips to Avoid Medications Errors",
-    "brand_names": "SECTION D: Nursing Protocols",
-    "see": "Section: SECTION D: Nursing Protocols",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
     "page_index": 412,
     "page_number": 413,
-    "book_page": 412,
-    "match_type": "EXACT_MATCH"
+    "book_page": 412
   },
   {
-    "name": "emergency",
-    "brand_names": "Section E: Referral barriers for maternal- neonatal care in humanitarian",
-    "see": "Section: Section E: Referral barriers for maternal- neonatal care in humanitarian",
-    "page_index": 16,
-    "page_number": 17,
-    "book_page": 16,
-    "match_type": "EXACT_MATCH"
+    "name": "Date of birth.",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 413,
+    "page_number": 414,
+    "book_page": 413
   },
   {
-    "name": "Section F: Maternal mental health",
-    "brand_names": "Section F: Maternal mental health",
-    "see": "Section: Section F: Maternal mental health",
-    "page_index": 371,
-    "page_number": 372,
-    "book_page": 371,
-    "match_type": "EXACT_MATCH"
+    "name": "Where alternative routes (oral/PR) or a dose range (5-10 mg) are ordered, the route",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 414,
+    "page_number": 415,
+    "book_page": 414
+  },
+  {
+    "name": "Non-prescription creams and pastes for the protection of skin (nappy rash), mucosal",
+    "brand_names": "PART IV: Cardiovascular Problems",
+    "see": "PART IV: Cardiovascular Problems",
+    "page_index": 415,
+    "page_number": 416,
+    "book_page": 415
+  },
+  {
+    "name": "Referral barriers for maternal- neonatal care in humanitarian",
+    "brand_names": "SECTION E: Referral Barriers in Humanitarian Emergencies",
+    "see": "SECTION E: Referral Barriers in Humanitarian Emergencies",
+    "page_index": 416,
+    "page_number": 417,
+    "book_page": 416
+  },
+  {
+    "name": "the presence of checkpoints and roadblocks.",
+    "brand_names": "SECTION E: Referral Barriers in Humanitarian Emergencies",
+    "see": "SECTION E: Referral Barriers in Humanitarian Emergencies",
+    "page_index": 417,
+    "page_number": 418,
+    "book_page": 417
+  },
+  {
+    "name": "Maternal Mental Health Disorders: Availability and",
+    "brand_names": "SECTION F: Maternal Mental Health",
+    "see": "SECTION F: Maternal Mental Health",
+    "page_index": 418,
+    "page_number": 419,
+    "book_page": 418
   }
 ]
