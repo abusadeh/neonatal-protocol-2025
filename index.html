@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Neonatal Protocol Handbook & Smart Pediatric Dose Calculator</title>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="theme-color" content="#1c4b82">
+  
+  <!-- Apple iOS PWA Meta Tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Neonatal Protocol">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=2.5.1">
+</head>
+<body>
+
+<div id="app-container">
+
+  <!-- 1. SEARCH & BOOK FORMULARY SCREEN (TAB 1) -->
+  <div id="search-screen" class="screen-view active">
+    <header class="app-header">
+      <div class="header-top">
+        <div class="app-title">
+          <img src="icon-192.png" alt="Cover" class="app-logo">
+          <div class="title-text-group">
+            <span class="title-main">Neonatal Protocol Handbook</span>
+            <span class="title-sub">The Johns Hopkins Hospital · 24th Ed</span>
+          </div>
+        </div>
+        <button id="search-jump-btn" class="icon-btn" title="Jump to Page">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </button>
+      </div>
+
+      <!-- Clean Search Box with placeholder -->
+      <div class="search-box-wrapper">
+        <svg class="search-icon-left" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="drug-search-input" class="search-input" placeholder="" autocomplete="off" autocorrect="off" spellcheck="false" dir="ltr">
+        <button id="clear-search-btn" class="clear-search-btn" style="display: none;">✕</button>
+      </div>
+    </header>
+
+    <main class="drug-list-container" id="drug-list">
+      <!-- Injected dynamically -->
+    </main>
+  </div>
+
+  <!-- 2. SMART PEDIATRIC DOSE CALCULATOR SCREEN (TAB 2) -->
+  <div id="calc-screen" class="screen-view">
+    <header class="app-header">
+      <div class="header-top">
+        <div class="app-title">
+          <img src="icon-192.png" alt="Cover" class="app-logo">
+          <div class="title-text-group">
+            <span class="title-main">Neonatal Protocol Handbook</span>
+            <span class="title-sub">Smart Pediatric Dose Calculator</span>
+          </div>
+        </div>
+        <div class="calc-badge">Pediatrics</div>
+      </div>
+    </header>
+
+    <main class="calc-scroll-container">
+      
+      <!-- 1. PATIENT PARAMETERS CARD -->
+      <section class="calc-card">
+        <div class="card-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span>Patient Parameters</span>
+        </div>
+
+        <div class="patient-grid">
+          <!-- Weight Input (kg only) -->
+          <div class="field-group">
+            <label for="patient-weight">Weight (kg) <span class="req">*</span></label>
+            <div class="input-with-affix">
+              <input type="number" id="patient-weight" class="calc-input" placeholder="e.g. 12" step="0.1" min="0.4" max="150" />
+              <span class="affix">kg</span>
+            </div>
+          </div>
+
+          <!-- Age Input & Linked Gestation Tier -->
+          <div class="field-group">
+            <div class="field-label-row">
+              <label for="patient-age-tier">Age & Gestational Category</label>
+              <span id="patient-category-badge" class="patient-category-badge">Child</span>
+            </div>
+            <select id="patient-age-tier" class="calc-select" style="font-weight: 700;">
+              <option value="neonate_preterm">Neonate: Preterm (&lt; 32–34 wk GA)</option>
+              <option value="neonate_term">Neonate: Term (≥ 35–37 wk GA, 0–28 days)</option>
+              <option value="infant">Infant (1–12 months)</option>
+              <option value="child" selected>Child (1–12 years)</option>
+              <option value="adolescent">Adolescent / Adult (≥ 12 yr / ≥ 50 kg)</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. DRUG SELECTOR CARD -->
+      <section class="calc-card">
+        <div class="card-title-row">
+          <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+            <span>Drug & Regimen</span>
+          </div>
+          <!-- Clean Mode Switch: Formulary vs Custom -->
+          <div class="mode-toggle-group">
+            <button type="button" class="mode-pill active" id="btn-mode-formulary">📖 Formulary (527)</button>
+            <button type="button" class="mode-pill" id="btn-mode-custom">⚙️ Custom Dose</button>
+          </div>
+        </div>
+
+        <!-- Drug Selection Dropdown -->
+        <div class="field-group" id="drug-select-group">
+          <div class="field-label-row">
+            <label for="drug-select">Select Drug:</label>
+            <span id="calc-drug-count" style="font-size: 0.72rem; color: #64748b; font-weight: 700;">125 Sections Available</span>
+          </div>
+          <!-- Search box to quickly filter all 527 drugs -->
+          <div class="search-box-wrapper" style="margin-bottom: 8px;">
+            <svg class="search-icon-left" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="text" id="calc-drug-search" class="search-input" placeholder="" autocomplete="off" autocorrect="off" spellcheck="false" dir="ltr" style="font-size: 0.88rem; padding: 8px 12px 8px 36px;">
+          </div>
+          <select id="drug-select" class="calc-select" dir="ltr">
+            <!-- Populated dynamically with all 527 drugs -->
+          </select>
+        </div>
+
+        <!-- Indication Selector (Dynamic & Linked to Age/Gestational Tier) -->
+        <div class="field-group" id="indication-group">
+          <div class="field-label-row">
+            <label for="indication-select">Clinical Indication & Dosing Tier (Neonatal Protocol):</label>
+            <span id="indication-route-badge" class="route-badge">PO / IV</span>
+          </div>
+          <select id="indication-select" class="calc-select">
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+
+        <!-- Concentration Selector (Dynamic per Neonatal Protocol + Custom option) -->
+        <div class="field-group" id="concentration-group">
+          <label for="concentration-select">Commercial Formulation (Neonatal Protocol):</label>
+          <select id="concentration-select" class="calc-select">
+            <!-- Populated dynamically with authentic book formulations + Custom option -->
+          </select>
+          
+          <!-- Manual Concentration inputs (shown when user selects Custom Concentration) -->
+          <div id="manual-conc-container" class="manual-conc-box" style="display: none;">
+            <div class="manual-conc-title">Enter Available Commercial Concentration:</div>
+            <div class="manual-conc-row">
+              <div class="input-with-affix" style="flex: 1;">
+                <input type="number" id="manual-conc-mg" class="calc-input" placeholder="e.g. 250" step="0.5" value="250">
+                <span class="affix">mg</span>
+              </div>
+              <span class="conc-divider">in</span>
+              <div class="input-with-affix" style="width: 100px;">
+                <input type="number" id="manual-conc-ml" class="calc-input" placeholder="e.g. 5" step="0.5" value="5">
+                <span class="affix">mL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Drug Specific Fields (Shown in Custom mode) -->
+        <div id="custom-drug-fields" style="display: none;">
+          <div class="patient-grid">
+            <div class="field-group">
+              <label for="custom-dose-val">Target Dose</label>
+              <div class="input-with-affix">
+                <input type="number" id="custom-dose-val" class="calc-input" placeholder="e.g. 15" step="0.5" value="15" />
+                <span class="affix">mg/kg</span>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="custom-dose-mode">Dosing Basis</label>
+              <select id="custom-dose-mode" class="calc-select">
+                <option value="per_dose">Per Dose</option>
+                <option value="per_day">Total Daily Dose (Divided)</option>
+              </select>
+            </div>
+          </div>
+          <div class="patient-grid">
+            <div class="field-group">
+              <label for="custom-freq">Dosing Schedule</label>
+              <select id="custom-freq" class="calc-select">
+                <option value="1">Once Daily (Daily - Q24H)</option>
+                <option value="2" selected>Twice Daily (q12h - BID)</option>
+                <option value="3">Three Times Daily (q8h - TID)</option>
+                <option value="4">Four Times Daily (q6h - QID)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="custom-conc-mg">Suspension Strength</label>
+              <div style="display: flex; gap: 6px; align-items: center;">
+                <input type="number" id="custom-conc-mg" class="calc-input" placeholder="mg" style="flex: 1;" value="250" />
+                <span style="font-weight: 700; color: #64748b;">in</span>
+                <input type="number" id="custom-conc-ml" class="calc-input" placeholder="mL" style="width: 70px;" value="5" />
+                <span style="font-weight: 700; color: #64748b;">mL</span>
+              </div>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="custom-max-dose">Maximum Daily Dose Ceiling (Optional)</label>
+            <div class="input-with-affix">
+              <input type="number" id="custom-max-dose" class="calc-input" placeholder="e.g. 2000" />
+              <span class="affix">mg</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CALCULATION RESULTS CARD -->
+      <section class="calc-card result-card" id="result-card">
+        <div class="result-header">
+          <div class="result-title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <span id="result-drug-title">Calculated Pediatric Dose & Regimen</span>
+          </div>
+          <div id="safety-status-badge" class="safety-badge safe">✅ Safe</div>
+        </div>
+
+        <!-- Big Highlight Dose Display -->
+        <div class="result-hero">
+          <div class="hero-label">Recommended Single Dose:</div>
+          <div class="hero-dose-row">
+            <span id="hero-dose-mg" class="hero-dose-num">--</span>
+            <span id="hero-dose-unit" class="hero-dose-unit">mg</span>
+          </div>
+          <div id="hero-syrup-box" class="hero-syrup-box">
+            <span class="syrup-icon">🥄</span>
+            <span>Liquid Volume to Administer: </span>
+            <strong id="hero-volume-ml" class="hero-vol-num">-- mL</strong>
+          </div>
+        </div>
+
+        <!-- Detailed Breakdown Grid -->
+        <div class="breakdown-grid">
+          <div class="breakdown-item">
+            <div class="b-label">Total Daily Dose:</div>
+            <div class="b-val" id="b-total-daily">-- mg / day</div>
+          </div>
+          <div class="breakdown-item">
+            <div class="b-label">Schedule & Frequency:</div>
+            <div class="b-val" id="b-frequency">--</div>
+          </div>
+          <div class="breakdown-item">
+            <div class="b-label">Recommended Duration:</div>
+            <div class="b-val" id="b-duration">As clinically indicated</div>
+          </div>
+          <div class="breakdown-item">
+            <div class="b-label">Maximum Safe Ceiling:</div>
+            <div class="b-val" id="b-max-ceiling">--</div>
+          </div>
+        </div>
+
+        <!-- Warning / Alerts Box -->
+        <div id="calc-alert-box" class="calc-alert-box" style="display: none;">
+          <!-- Injected dynamically -->
+        </div>
+
+        <!-- Clinical Notes Box -->
+        <div id="calc-notes-box" class="calc-notes-box">
+          <div class="notes-header">📌 Clinical Pearl (Neonatal Protocol):</div>
+          <div id="calc-notes-text" class="notes-body">Please enter patient weight to compute dose.</div>
+        </div>
+
+        <!-- Button to jump to book page -->
+        <button type="button" id="btn-view-in-book" class="btn-view-book">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+          <span id="btn-view-book-text">📖 Open Drug Page in Neonatal Health Protocol 2025</span>
+        </button>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- 3. PAGE VIEWER SCREEN -->
+  <div id="page-screen" class="screen-view">
+    <header class="page-viewer-header">
+      <button id="back-to-search-btn" class="icon-btn" title="Back to Formulary">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      </button>
+
+      <div class="viewer-title-box">
+        <div id="viewer-drug-title" class="viewer-drug-title">ACETAMINOPHEN</div>
+        <div id="viewer-page-subtitle" class="viewer-page-subtitle">Book P. 840 (1/420)</div>
+      </div>
+
+      <div class="viewer-actions">
+        <!-- Calculate Dose Button -->
+        <button id="calc-drug-btn" class="icon-btn highlight-btn" title="Smart Dose Calculator for this drug">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+            <line x1="8" y1="6" x2="16" y2="6"></line>
+            <line x1="16" y1="14" x2="16" y2="18"></line>
+            <path d="M16 10h.01"></path>
+            <path d="M12 10h.01"></path>
+            <path d="M8 10h.01"></path>
+            <path d="M12 14h.01"></path>
+            <path d="M8 14h.01"></path>
+          </svg>
+        </button>
+
+        <!-- Copy Text Button -->
+        <button id="copy-text-btn" class="icon-btn" title="Copy Page Text">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        </button>
+
+        <!-- Export / Share Page Button -->
+        <button id="export-page-btn" class="icon-btn" title="Export & Share Page">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+        </button>
+
+        <!-- Direct Search Button -->
+        <button id="direct-search-btn" class="icon-btn" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="canvas-wrapper" id="canvas-wrapper">
+      <div id="spinner" class="spinner-overlay" style="display: none;">
+        <div class="spinner"></div>
+      </div>
+      <img id="page-image" class="page-image" alt="Book Page" />
+    </div>
+
+    <footer class="bottom-nav">
+      <button id="prev-page-btn" class="icon-btn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+
+      <div id="page-jump-pill" class="nav-pill">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        <span id="nav-page-indicator">P. 840 (1/420)</span>
+      </div>
+
+      <button id="next-page-btn" class="icon-btn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </footer>
+  </div>
+
+  <!-- PERSISTENT MAIN BOTTOM TAB BAR -->
+  <nav class="main-bottom-nav" id="main-bottom-nav">
+    <button id="nav-btn-book" class="nav-tab active">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+      </svg>
+      <span>Handbook</span>
+    </button>
+    <button id="nav-btn-calc" class="nav-tab">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+        <line x1="8" y1="6" x2="16" y2="6"></line>
+        <line x1="16" y1="14" x2="16" y2="18"></line>
+        <path d="M16 10h.01"></path>
+        <path d="M12 10h.01"></path>
+        <path d="M8 10h.01"></path>
+        <path d="M12 14h.01"></path>
+        <path d="M8 14h.01"></path>
+        <path d="M12 18h.01"></path>
+        <path d="M8 18h.01"></path>
+      </svg>
+      <span>Dose Calculator</span>
+    </button>
+  </nav>
+
+</div>
+
+<!-- VIEW & COPY TEXT MODAL -->
+<div id="text-modal" class="modal-overlay">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h3 id="text-modal-title" class="modal-title">Page Text</h3>
+      <button class="icon-btn close-modal-btn">✕</button>
+    </div>
+    <div id="text-modal-body" class="modal-body" dir="ltr"></div>
+    <div class="modal-footer">
+      <button id="btn-copy-all" class="btn btn-primary">Copy All</button>
+      <button class="btn btn-secondary close-modal-btn">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- EXPORT / SHARE MODAL -->
+<div id="export-modal" class="modal-overlay">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h3 class="modal-title">Export & Share Page</h3>
+      <button class="icon-btn close-modal-btn">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-bottom: 14px; font-weight: 500;">Select export format for current page:</p>
+      
+      <div id="export-image-btn" class="export-option-card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+        <div>
+          <div style="font-weight: 700; font-size: 0.95rem;">Export High-Resolution Image (PNG)</div>
+          <div style="font-size: 0.8rem; color: #64748b;">Save or share the high-definition original book page</div>
+        </div>
+      </div>
+
+      <div id="export-text-btn" class="export-option-card">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+        <div>
+          <div style="font-weight: 700; font-size: 0.95rem;">Share Extracted Text</div>
+          <div style="font-size: 0.8rem; color: #64748b;">Share dosage & prescribing text via WhatsApp, Email, etc.</div>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary close-modal-btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- JUMP TO PAGE MODAL -->
+<div id="jump-modal" class="modal-overlay">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h3 class="modal-title">Jump to Page</h3>
+      <button class="icon-btn close-modal-btn">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-bottom: 12px; font-weight: 500;">Enter Neonatal Protocol page number (840 - 1283):</p>
+      <input type="number" id="jump-page-input" class="search-input" min="840" max="1283" style="text-align: center; font-size: 1.2rem; font-weight: bold;">
+    </div>
+    <div class="modal-footer">
+      <button id="btn-confirm-jump" class="btn btn-primary">Go</button>
+      <button class="btn btn-secondary close-modal-btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast-msg">Copied successfully</div>
+
+<!-- Scripts -->
+<script src="calculator_drugs.js?v=2.5.1"></script>
+<script src="app.js?v=2.5.1"></script>
+
+<!-- Service Worker & Aggressive Cache Invalidation -->
+<script>
+  (function() {
+    const CURRENT_VERSION = '2.5.1';
+    const storedVersion = localStorage.getItem('harriet_lane_pwa_version');
+
+    if (storedVersion !== CURRENT_VERSION) {
+      if ('caches' in window) {
+        caches.keys().then((keys) => {
+          return Promise.all(keys.map((k) => caches.delete(k)));
+        }).then(() => {
+          localStorage.setItem('harriet_lane_pwa_version', CURRENT_VERSION);
+          console.log('[PWA] Stale caches purged for v' + CURRENT_VERSION);
+        });
+      } else {
+        localStorage.setItem('harriet_lane_pwa_version', CURRENT_VERSION);
+      }
+    }
+
+    if ('serviceWorker' in navigator) {
+      let refreshing = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!refreshing) {
+          refreshing = true;
+          window.location.reload();
+        }
+      });
+
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js?v=' + CURRENT_VERSION)
+          .then((reg) => {
+            console.log('ServiceWorker registered:', reg.scope);
+            reg.update();
+          })
+          .catch((err) => console.log('ServiceWorker error:', err));
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>

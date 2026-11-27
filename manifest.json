@@ -1,0 +1,21 @@
+﻿{
+  "name": "National Neonatal Health Protocol 2025",
+  "short_name": "Protocol 2025",
+  "description": "National Neonatal Health Protocol 2025 Comprehensive Guidelines",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1b2a",
+  "theme_color": "#00695c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
